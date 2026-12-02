@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "388674491691",
+    "project_id": "vetpoint-6814b",
+    "storage_bucket": "vetpoint-6814b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388674491691:android:8f92ea88cdafb75322a16e",
+        "android_client_info": {
+          "package_name": "com.example.vetpoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBTysXy5VvZ84b_TGp0uV_ENC8S81jwHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
